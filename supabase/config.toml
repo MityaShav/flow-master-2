@@ -1,0 +1,19 @@
+project_id = "wbqnoomzskwoqaebrjga"
+
+[functions.process-delayed-messages]
+verify_jwt = false
+
+[functions.validate-telegram-token]
+verify_jwt = false
+
+[functions.telegram-webhook]
+verify_jwt = false
+
+[functions.setup-telegram-webhook]
+verify_jwt = false
+
+[functions.send-campaign]
+verify_jwt = false
+
+[functions.process-scheduled-campaigns]
+verify_jwt = false
